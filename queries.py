@@ -12,7 +12,7 @@ django.setup()
 from myapp.models import Employee, Project, Task 
 
 # 1. Tasks for a specific employee
-employee = Employee.objects.first()  # id=1ও ব্যবহার করতে পারো
+employee = Employee.objects.first()
 tasks = Task.objects.filter(assigned_to=employee)
 print("Tasks for employee:", employee.name)
 for t in tasks:
